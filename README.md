@@ -1,4 +1,4 @@
-# ttracked - Open-source Geolocation Tool
+# OCTO - Open-source Geolocation Tool
 
 **Team Name:** Mohammad Jihad  
 **Track:** Wargaming
